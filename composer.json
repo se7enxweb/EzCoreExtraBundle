@@ -35,6 +35,11 @@
         "ibexa/design-engine": "Design fallback mechanism for Ibexa (previously part of EzCoreExtraBundle)"
     },
     "replace": {
-        "lolautruche/ez-core-extra-bundle": "*"
+        "lolautruche/ez-core-extra-bundle": "self.version"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-ibexa6": "6.0.x-dev"
+        }
     }
 }
