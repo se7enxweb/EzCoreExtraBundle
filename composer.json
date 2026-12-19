@@ -4,7 +4,7 @@
     "require": {
         "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2",
         "twig/twig": "^3.0",
-        "se7enxweb/synergy": "~8.2.4"
+        "se7enxweb/synergy": "~8.2.5"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
