@@ -2,16 +2,9 @@
     "name": "se7enxweb/ez-core-extra-bundle",
     "description": "Extra sugar for building Ibexa websites",
     "require": {
-        "ibexa/core": "^6.0",
+        "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2",
         "twig/twig": "^3.0",
-        "symfony/config": "^8.1",
-        "symfony/event-dispatcher": "^8.1",
-        "symfony/dependency-injection": "^8.1",
-        "symfony/security-core": "^8.1",
-        "symfony/http-foundation": "^8.1",
-        "symfony/http-kernel": "^8.1",
-        "symfony/expression-language": "^8.1",
-        "symfony/options-resolver": "^8.1"
+        "se7enxweb/synergy": "~8.2.4"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
